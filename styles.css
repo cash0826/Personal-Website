@@ -1,0 +1,49 @@
+/* Center the header content */
+header {
+    text-align: center;
+    padding: 20px;
+}
+/* Style the main content area */
+main {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #c3c3c3;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/*Style the navigation bar*/
+nav {
+    text-align: center;
+    padding: 10px;
+    background-color: #eae6e6;
+    overflow: hidden;
+}
+/* Style the footer */
+footer {
+    text-align: center;
+    padding: 0.5px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+}
+
+/* Add hover effects to links */
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/*Turn the project sections into a grid layout*/
+#projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 20px;
+}
